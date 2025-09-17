@@ -2,6 +2,6 @@ PATCH http://localhost:3000/users
 Content-Type: application/json
 
 {
-  "email": "johndeo@gmail.com",
-  "password": "Newpassword123"
+  "email": "john",
+  "password": "Password123#"
 }

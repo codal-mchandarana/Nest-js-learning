@@ -1,10 +1,4 @@
-import { PartialType } from "@nestjs/mapped-types";
-import { CreateUserDto } from "./create-user.dto";
+import { CreateUserDto } from './create-user.dto';
+import { PartialType } from '@nestjs/mapped-types';
 
-export class PatchUserDto extends PartialType(CreateUserDto) {
-    // This class will inherit all properties from CreateUserDto
-    // and make them optional for patching user data.
-
-    
-
-}
+export class PatchUserDto extends PartialType(CreateUserDto) {}
